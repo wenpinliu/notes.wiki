@@ -1,4 +1,4 @@
-Welcome to the notes wiki!
+這頁是 音電可死
 
 * 如果要換別的 wiki, 參閱 [Personal wiki](https://en.wikipedia.org/wiki/Personal_wiki)
 或 [wifi software](https://en.wikipedia.org/wiki/List_of_wiki_software)
