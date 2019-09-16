@@ -1,7 +1,8 @@
-### env setup
+### 指令
 Poky 是下 `'. oe-init-build-env <builddir>'`
 
-或是 Freescale(NXP) 的 `'. setup-environment <builddir>'`
+或是 Freescale(NXP) 的 `'. setup-environment <builddir>'` 或
+`DISTRO=fsl-imx-XXX MACHINE=imxYYY . fsl-setup-release.sh -b <builddir>`
 
 ### local.conf
 在 `$BUILDDIR/conf/` 裡面.
