@@ -31,3 +31,14 @@ bitbake -e [recipename/target recipe:do_task ...]
 ### [Yocto 實用技巧](https://www.kancloud.cn/digest/yocto)
 
 蠻多樣的
+
+
+### [BitBake 实用指南](http://sunyongfeng.com/201610/programmer/yocto/Bitbake_practical_guide)
+以 bitbake 的角度介紹 recipe 跟 layer
+
+其總結:
+* BitBake 是一个执行 python 和 shell 脚本的引擎；
+* 常见的 BitBake 工程设计与一些默认文件的位置；
+* BitBake 使用的 5 种文件类型（.bb，.bbclass，.bbappend，.conf 和 include 文件）；
+* BitBake 函数和 task，说明如何组织、分组和调用它们；
+* BitBake 变量及其基本使用方法 。
