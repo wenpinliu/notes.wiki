@@ -7,9 +7,10 @@
 <https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet>
 
 ***
+# Alexa
+[用 curl 與 Alexa 對話](https://github.com/gravesjohnr/AlexaNotificationCurl)
 
-
-
+***
 # Yocto
 
 參閱
